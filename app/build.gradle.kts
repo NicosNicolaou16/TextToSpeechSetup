@@ -9,6 +9,7 @@ android {
     namespace = "com.nicos.texttospeechsetup"
     buildToolsVersion = "37.0.0"
     compileSdk = 37
+    compileSdkMinor = 1
 
     defaultConfig {
         applicationId = "com.nicos.texttospeechsetup"
