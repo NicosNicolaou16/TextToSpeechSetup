@@ -104,8 +104,9 @@ Box(modifier = modifier, contentAlignment = Alignment.Center) {
 
 - **Target SDK:** **37**
 - **Minimum SDK:** **29**
-- **Kotlin Version:** **2.4.10**
-- **Gradle Version:** **9.3.1**
+- **Kotlin Version:** **2.5.0**
+- **AGP Version:** **9.5.3**
+- **Gradle Version:** **9.9.3**
 
 ## 📚 References & Tutorials
 
